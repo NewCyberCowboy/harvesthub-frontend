@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\components\\layout",
+    "\\src\\hooks",
+    "\\src\\pages",
+    "\\src\\pages\\dashboard",
+    "\\src\\pages\\products",
+    "\\src\\store",
+    "\\src\\types",
+    "\\src\\utils"
+  ],
+  "SelectedNode": "\\src\\pages\\products\\ProductCard.tsx",
+  "PreviewInSolutionExplorer": false
+}

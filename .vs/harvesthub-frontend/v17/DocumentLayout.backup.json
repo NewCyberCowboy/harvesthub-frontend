@@ -1,0 +1,1996 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\CheckoutPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\CheckoutPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\SuccessPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\SuccessPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductsPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\products\\ProductsPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\products\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\OrderReview.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\OrderReview.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\backend.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\backend.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\orders.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\orders.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\order.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\order.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\orders.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\orders.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\PaymentMethodForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\PaymentMethodForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DeliveryTimeForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\DeliveryTimeForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DashboardPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\DashboardPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\ContactForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\ContactForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\AddressForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\checkout\\components\\AddressForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProducts.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useProducts.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\products.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\products.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\products.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\products.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\auth.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\auth.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\cart.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\cart.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductDetailPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\products\\ProductDetailPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\product.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\product.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\productMapper.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\productMapper.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProductDetail.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useProductDetail.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useApi.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useApi.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\axios.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\axios.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\id-converter.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\id-converter.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\UsersManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\UsersManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\adminStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\adminStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\users.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\users.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\AdminDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\AdminDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\AdminLayout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\admin\\AdminLayout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminSidebar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\components\\AdminSidebar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminStats.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\components\\AdminStats.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\reviews.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\reviews.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ReviewsManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\ReviewsManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\OrdersManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\OrdersManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\App.tsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.tsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\CategoriesManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\CategoriesManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\addresses.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\addresses.store.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useCart.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useCart.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\CategoryForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\admin\\CategoryForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\categories.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\categories.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\ProductForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\admin\\ProductForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ProductsManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\ProductsManagement.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useRequireAdmin.ts||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useRequireAdmin.ts||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\AdminLayout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\layout\\AdminLayout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\categoriesStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\categoriesStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.app.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tsconfig.app.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\ConfirmDialog.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ui\\ConfirmDialog.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ AdminDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\admin\\ AdminDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\RatingStars.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\reviews\\RatingStars.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewItem.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\reviews\\ReviewItem.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\reviews\\ReviewForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\AddressesPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\AddressesPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\TestPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\TestPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\addresses.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\addresses.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\AddressFormModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AddressFormModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\OrdersPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\OrdersPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\DashboardPage.tsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\DashboardPage.tsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\LoginPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\auth\\LoginPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\auth.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\auth.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useAuth.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useAuth.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\ProfilePage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\ProfilePage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\FavoritesPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\FavoritesPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\Sidebar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\components\\Sidebar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Header.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\layout\\Header.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\OrderCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\dashboard\\components\\OrderCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Footer.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\layout\\Footer.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductRating.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\products\\ProductRating.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductGallery.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\products\\ProductGallery.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\products\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\FarmerInfo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\products\\FarmerInfo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ApiDiagnosticsDetailed.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ApiDiagnosticsDetailed.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\constants\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\constants\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\contexts\\ThemeContext.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\contexts\\ThemeContext.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\frontend.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\frontend.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\forms.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\forms.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\category.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\category.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\cart.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\cart.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\auth.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\auth.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\NotFoundPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\NotFoundPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\HomePage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\HomePage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\FarmersPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\FarmersPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\AboutPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\AboutPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\cart\\CartPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\cart\\CartPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\RegisterPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\auth\\RegisterPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\api-test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\api-test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SafeTestConnection.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\SafeTestConnection.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SimpleApiTest.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\SimpleApiTest.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestRegistration.tsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\TestRegistration.tsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestConnection.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\TestConnection.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\api-test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\api-test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\formatters.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\formatters.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useOrders.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useOrders.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Button.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ui\\Button.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\lib\\utils.ts||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\lib\\utils.ts||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\types\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\cn.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\cn.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartItem.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\cart\\CartItem.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\EmptyCart.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\cart\\EmptyCart.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartButton.tsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\cart\\CartButton.tsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\data\\mockProducts.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\data\\mockProducts.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Layout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\layout\\Layout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Card.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ui\\Card.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\styles\\globals.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\styles\\globals.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tailwind.config.js||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tailwind.config.js||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\postcss.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:postcss.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.prettierrc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.prettierrc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\assets\\react.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets\\react.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.node.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tsconfig.node.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.eslintrc.cjs||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.eslintrc.cjs||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 861,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SuccessPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\SuccessPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\SuccessPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\SuccessPage.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\SuccessPage.tsx",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwCIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:39:10.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "orders.store.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\orders.store.ts",
+              "RelativeDocumentMoniker": "src\\store\\orders.store.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\orders.store.ts",
+              "RelativeToolTip": "src\\store\\orders.store.ts",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAwwGoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:30:59.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "backend.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\backend.ts",
+              "RelativeDocumentMoniker": "src\\types\\backend.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\backend.ts",
+              "RelativeToolTip": "src\\types\\backend.ts",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:22:26.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductCard.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductCard.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\products\\ProductCard.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductCard.tsx",
+              "RelativeToolTip": "src\\pages\\products\\ProductCard.tsx",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAkwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:02:42.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductsPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\products\\ProductsPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductsPage.tsx",
+              "RelativeToolTip": "src\\pages\\products\\ProductsPage.tsx",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAUwKIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:12:45.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderReview.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\OrderReview.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\OrderReview.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\OrderReview.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\OrderReview.tsx",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAgwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:37:27.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckoutPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\CheckoutPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\CheckoutPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\CheckoutPage.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\CheckoutPage.tsx",
+              "ViewState": "AgIAAHsAAAAAAAAAAAArwIoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:32:30.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "order.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\order.ts",
+              "RelativeDocumentMoniker": "src\\types\\order.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\order.ts",
+              "RelativeToolTip": "src\\types\\order.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:30:39.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "orders.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\orders.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\orders.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\orders.api.ts",
+              "RelativeToolTip": "src\\api\\orders.api.ts",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:24:09.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentMethodForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\PaymentMethodForm.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\PaymentMethodForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\PaymentMethodForm.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\PaymentMethodForm.tsx",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswEsAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:37:05.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeliveryTimeForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DeliveryTimeForm.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\DeliveryTimeForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DeliveryTimeForm.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\DeliveryTimeForm.tsx",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAswIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:36:32.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DashboardPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\DashboardPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\DashboardPage.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\DashboardPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:13:18.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContactForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\ContactForm.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\ContactForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\ContactForm.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\ContactForm.tsx",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:31:37.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddressForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\AddressForm.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\checkout\\components\\AddressForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\checkout\\components\\AddressForm.tsx",
+              "RelativeToolTip": "src\\pages\\checkout\\components\\AddressForm.tsx",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:31:54.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\index.ts",
+              "RelativeDocumentMoniker": "src\\types\\index.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\index.ts",
+              "RelativeToolTip": "src\\types\\index.ts",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:04:15.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "auth.store.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\auth.store.ts",
+              "RelativeDocumentMoniker": "src\\store\\auth.store.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\auth.store.ts",
+              "RelativeToolTip": "src\\store\\auth.store.ts",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:41:39.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "useProducts.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProducts.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useProducts.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProducts.ts",
+              "RelativeToolTip": "src\\hooks\\useProducts.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:26:21.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "products.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\products.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\products.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\products.api.ts",
+              "RelativeToolTip": "src\\api\\products.api.ts",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:16:09.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "products.store.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\products.store.ts",
+              "RelativeDocumentMoniker": "src\\store\\products.store.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\products.store.ts",
+              "RelativeToolTip": "src\\store\\products.store.ts",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswEwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:25:05.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "cart.store.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\cart.store.ts",
+              "RelativeDocumentMoniker": "src\\store\\cart.store.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\cart.store.ts",
+              "RelativeToolTip": "src\\store\\cart.store.ts",
+              "ViewState": "AgIAAIMAAAAAAAAAAIAwwJIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:40:03.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDetailPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductDetailPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\products\\ProductDetailPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\products\\ProductDetailPage.tsx",
+              "RelativeToolTip": "src\\pages\\products\\ProductDetailPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:12:50.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "product.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\product.ts",
+              "RelativeDocumentMoniker": "src\\types\\product.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\product.ts",
+              "RelativeToolTip": "src\\types\\product.ts",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswDUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:00:44.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "productMapper.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\productMapper.ts",
+              "RelativeDocumentMoniker": "src\\utils\\productMapper.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\productMapper.ts",
+              "RelativeToolTip": "src\\utils\\productMapper.ts",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T15:48:18.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "useProductDetail.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProductDetail.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useProductDetail.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useProductDetail.ts",
+              "RelativeToolTip": "src\\hooks\\useProductDetail.ts",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-04T02:29:28.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "useApi.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useApi.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useApi.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useApi.ts",
+              "RelativeToolTip": "src\\hooks\\useApi.ts",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:26:02.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "axios.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\axios.ts",
+              "RelativeDocumentMoniker": "src\\api\\axios.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\axios.ts",
+              "RelativeToolTip": "src\\api\\axios.ts",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswFcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:06:54.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "id-converter.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\id-converter.ts",
+              "RelativeDocumentMoniker": "src\\utils\\id-converter.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\id-converter.ts",
+              "RelativeToolTip": "src\\utils\\id-converter.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T04:24:08.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UsersManagement.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\UsersManagement.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\UsersManagement.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\UsersManagement.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\UsersManagement.tsx",
+              "ViewState": "AgIAAAgAAAAAAAAAAAApwBUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:02:02.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "adminStore.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\adminStore.ts",
+              "RelativeDocumentMoniker": "src\\store\\adminStore.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\adminStore.ts",
+              "RelativeToolTip": "src\\store\\adminStore.ts",
+              "ViewState": "AgIAAIABAAAAAAAAAAAwwKABAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:39:11.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "users.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\users.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\users.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\users.api.ts",
+              "RelativeToolTip": "src\\api\\users.api.ts",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-04T02:03:07.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminDashboard.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\AdminDashboard.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\AdminDashboard.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\AdminDashboard.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\AdminDashboard.tsx",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAwwB8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T17:45:55.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminLayout.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\AdminLayout.tsx",
+              "RelativeDocumentMoniker": "src\\components\\admin\\AdminLayout.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\AdminLayout.tsx",
+              "RelativeToolTip": "src\\components\\admin\\AdminLayout.tsx",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAswJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-04T01:52:16.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AdminSidebar.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminSidebar.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\components\\AdminSidebar.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminSidebar.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\components\\AdminSidebar.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:06:39.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdminStats.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminStats.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\components\\AdminStats.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\components\\AdminStats.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\components\\AdminStats.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:14:42.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "reviews.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\reviews.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\reviews.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\reviews.api.ts",
+              "RelativeToolTip": "src\\api\\reviews.api.ts",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:24:28.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReviewsManagement.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ReviewsManagement.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\ReviewsManagement.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ReviewsManagement.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\ReviewsManagement.tsx",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAswD0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T17:46:51.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrdersManagement.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\OrdersManagement.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\OrdersManagement.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\OrdersManagement.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\OrdersManagement.tsx",
+              "ViewState": "AgIAAFkAAAAAAAAAAIAwwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:01:57.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\App.tsx",
+              "RelativeDocumentMoniker": "src\\App.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\App.tsx",
+              "RelativeToolTip": "src\\App.tsx",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswFEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:07:26.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CategoriesManagement.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\CategoriesManagement.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\CategoriesManagement.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\CategoriesManagement.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\CategoriesManagement.tsx",
+              "ViewState": "AgIAACwBAAAAAAAAAAAswEwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T17:46:25.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "addresses.store.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\addresses.store.ts",
+              "RelativeDocumentMoniker": "src\\store\\addresses.store.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\addresses.store.ts",
+              "RelativeToolTip": "src\\store\\addresses.store.ts",
+              "ViewState": "AgIAAKUAAAAAAAAAAADwv8QAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T15:15:43.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "useCart.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useCart.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useCart.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useCart.ts",
+              "RelativeToolTip": "src\\hooks\\useCart.ts",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:57:09.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CategoryForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\CategoryForm.tsx",
+              "RelativeDocumentMoniker": "src\\components\\admin\\CategoryForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\CategoryForm.tsx",
+              "RelativeToolTip": "src\\components\\admin\\CategoryForm.tsx",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAswLQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T17:33:57.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "categories.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\categories.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\categories.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\categories.api.ts",
+              "RelativeToolTip": "src\\api\\categories.api.ts",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:24:19.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\ProductForm.tsx",
+              "RelativeDocumentMoniker": "src\\components\\admin\\ProductForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\admin\\ProductForm.tsx",
+              "RelativeToolTip": "src\\components\\admin\\ProductForm.tsx",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAswBIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:42:18.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductsManagement.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ProductsManagement.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\ProductsManagement.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ProductsManagement.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\ProductsManagement.tsx",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAswIoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:01:49.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "useRequireAdmin.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useRequireAdmin.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useRequireAdmin.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useRequireAdmin.ts",
+              "RelativeToolTip": "src\\hooks\\useRequireAdmin.ts",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:04:16.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminLayout.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\AdminLayout.tsx",
+              "RelativeDocumentMoniker": "src\\components\\layout\\AdminLayout.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\AdminLayout.tsx",
+              "RelativeToolTip": "src\\components\\layout\\AdminLayout.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:07:26.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "categoriesStore.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\categoriesStore.ts",
+              "RelativeDocumentMoniker": "src\\store\\categoriesStore.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\store\\categoriesStore.ts",
+              "RelativeToolTip": "src\\store\\categoriesStore.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T17:41:12.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "vite.config.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\vite.config.ts",
+              "RelativeDocumentMoniker": "vite.config.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\vite.config.ts",
+              "RelativeToolTip": "vite.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:00:48.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "tsconfig.app.json",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.app.json",
+              "RelativeDocumentMoniker": "tsconfig.app.json",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.app.json",
+              "RelativeToolTip": "tsconfig.app.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T11:27:34.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ConfirmDialog.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\ConfirmDialog.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ui\\ConfirmDialog.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\ConfirmDialog.tsx",
+              "RelativeToolTip": "src\\components\\ui\\ConfirmDialog.tsx",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:42:45.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.json",
+              "RelativeDocumentMoniker": "tsconfig.json",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.json",
+              "RelativeToolTip": "tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T11:00:20.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": " AdminDashboard.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ AdminDashboard.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\admin\\ AdminDashboard.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\admin\\ AdminDashboard.tsx",
+              "RelativeToolTip": "src\\pages\\admin\\ AdminDashboard.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:01:41.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RatingStars.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\RatingStars.tsx",
+              "RelativeDocumentMoniker": "src\\components\\reviews\\RatingStars.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\RatingStars.tsx",
+              "RelativeToolTip": "src\\components\\reviews\\RatingStars.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:05:50.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ReviewItem.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewItem.tsx",
+              "RelativeDocumentMoniker": "src\\components\\reviews\\ReviewItem.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewItem.tsx",
+              "RelativeToolTip": "src\\components\\reviews\\ReviewItem.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:05:45.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ReviewForm.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewForm.tsx",
+              "RelativeDocumentMoniker": "src\\components\\reviews\\ReviewForm.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\reviews\\ReviewForm.tsx",
+              "RelativeToolTip": "src\\components\\reviews\\ReviewForm.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T16:05:33.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AddressesPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\AddressesPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\AddressesPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\AddressesPage.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\AddressesPage.tsx",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAIwN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:51:56.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "TestPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\TestPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\TestPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\TestPage.tsx",
+              "RelativeToolTip": "src\\pages\\TestPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T04:42:29.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "addresses.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\addresses.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\addresses.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\addresses.api.ts",
+              "RelativeToolTip": "src\\api\\addresses.api.ts",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T15:15:07.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AddressFormModal.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\AddressFormModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AddressFormModal.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\AddressFormModal.tsx",
+              "RelativeToolTip": "src\\components\\AddressFormModal.tsx",
+              "ViewState": "AgIAALMAAAAAAAAAAADwv9IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T15:17:18.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "OrdersPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\OrdersPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\OrdersPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\OrdersPage.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\OrdersPage.tsx",
+              "ViewState": "AgIAAFAAAAAAAAAAAAD4v0sAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:50:42.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DashboardPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\DashboardPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\DashboardPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\DashboardPage.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\DashboardPage.tsx",
+              "ViewState": "AgIAAL8AAAAAAAAAAAD4v88AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:46:12.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "LoginPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\auth\\LoginPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "RelativeToolTip": "src\\pages\\auth\\LoginPage.tsx",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:54:05.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "auth.api.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\auth.api.ts",
+              "RelativeDocumentMoniker": "src\\api\\auth.api.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\auth.api.ts",
+              "RelativeToolTip": "src\\api\\auth.api.ts",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvykAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:15:40.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "useAuth.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useAuth.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useAuth.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useAuth.ts",
+              "RelativeToolTip": "src\\hooks\\useAuth.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:26:13.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProfilePage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\ProfilePage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\ProfilePage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\ProfilePage.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\ProfilePage.tsx",
+              "ViewState": "AgIAAKAAAAAAAAAAAADwv78AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:51:25.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "FavoritesPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\FavoritesPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\FavoritesPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\FavoritesPage.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\FavoritesPage.tsx",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvz0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:52:37.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Sidebar.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\Sidebar.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\components\\Sidebar.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\Sidebar.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\components\\Sidebar.tsx",
+              "ViewState": "AgIAADYAAAAAAAAAAADwv1UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:46:21.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Header.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Header.tsx",
+              "RelativeDocumentMoniker": "src\\components\\layout\\Header.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Header.tsx",
+              "RelativeToolTip": "src\\components\\layout\\Header.tsx",
+              "ViewState": "AgIAAH0AAAAAAAAAAADwv5wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:48:26.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "OrderCard.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\OrderCard.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\dashboard\\components\\OrderCard.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\dashboard\\components\\OrderCard.tsx",
+              "RelativeToolTip": "src\\pages\\dashboard\\components\\OrderCard.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:46:35.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Footer.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Footer.tsx",
+              "RelativeDocumentMoniker": "src\\components\\layout\\Footer.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Footer.tsx",
+              "RelativeToolTip": "src\\components\\layout\\Footer.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:52:29.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ProductRating.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductRating.tsx",
+              "RelativeDocumentMoniker": "src\\components\\products\\ProductRating.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductRating.tsx",
+              "RelativeToolTip": "src\\components\\products\\ProductRating.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:34:09.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ProductGallery.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductGallery.tsx",
+              "RelativeDocumentMoniker": "src\\components\\products\\ProductGallery.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductGallery.tsx",
+              "RelativeToolTip": "src\\components\\products\\ProductGallery.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:33:07.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ProductCard.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductCard.tsx",
+              "RelativeDocumentMoniker": "src\\components\\products\\ProductCard.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\ProductCard.tsx",
+              "RelativeToolTip": "src\\components\\products\\ProductCard.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:37:22.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "FarmerInfo.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\FarmerInfo.tsx",
+              "RelativeDocumentMoniker": "src\\components\\products\\FarmerInfo.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\products\\FarmerInfo.tsx",
+              "RelativeToolTip": "src\\components\\products\\FarmerInfo.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:34:25.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ApiDiagnosticsDetailed.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ApiDiagnosticsDetailed.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ApiDiagnosticsDetailed.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ApiDiagnosticsDetailed.tsx",
+              "RelativeToolTip": "src\\components\\ApiDiagnosticsDetailed.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T05:35:59.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "index.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\constants\\index.ts",
+              "RelativeDocumentMoniker": "src\\constants\\index.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\constants\\index.ts",
+              "RelativeToolTip": "src\\constants\\index.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:45:39.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ThemeContext.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\contexts\\ThemeContext.tsx",
+              "RelativeDocumentMoniker": "src\\contexts\\ThemeContext.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\contexts\\ThemeContext.tsx",
+              "RelativeToolTip": "src\\contexts\\ThemeContext.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:08:17.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "main.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\main.tsx",
+              "RelativeDocumentMoniker": "src\\main.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\main.tsx",
+              "RelativeToolTip": "src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:25:21.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "env.d.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\env.d.ts",
+              "RelativeDocumentMoniker": "src\\env.d.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\env.d.ts",
+              "RelativeToolTip": "src\\env.d.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:56:32.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "frontend.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\frontend.ts",
+              "RelativeDocumentMoniker": "src\\types\\frontend.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\frontend.ts",
+              "RelativeToolTip": "src\\types\\frontend.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:56:21.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "forms.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\forms.ts",
+              "RelativeDocumentMoniker": "src\\types\\forms.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\forms.ts",
+              "RelativeToolTip": "src\\types\\forms.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:46:51.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "category.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\category.ts",
+              "RelativeDocumentMoniker": "src\\types\\category.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\category.ts",
+              "RelativeToolTip": "src\\types\\category.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:53:55.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "cart.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\cart.ts",
+              "RelativeDocumentMoniker": "src\\types\\cart.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\cart.ts",
+              "RelativeToolTip": "src\\types\\cart.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:53:08.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "auth.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\auth.ts",
+              "RelativeDocumentMoniker": "src\\types\\auth.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\auth.ts",
+              "RelativeToolTip": "src\\types\\auth.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:41:21.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "NotFoundPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\NotFoundPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\NotFoundPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\NotFoundPage.tsx",
+              "RelativeToolTip": "src\\pages\\NotFoundPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T12:09:51.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "HomePage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\HomePage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\HomePage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\HomePage.tsx",
+              "RelativeToolTip": "src\\pages\\HomePage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:12:19.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "FarmersPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\FarmersPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\FarmersPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\FarmersPage.tsx",
+              "RelativeToolTip": "src\\pages\\FarmersPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T12:09:21.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "AboutPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\AboutPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\AboutPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\AboutPage.tsx",
+              "RelativeToolTip": "src\\pages\\AboutPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T12:08:57.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "CartPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\cart\\CartPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\cart\\CartPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\cart\\CartPage.tsx",
+              "RelativeToolTip": "src\\pages\\cart\\CartPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:13:10.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "RegisterPage.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\RegisterPage.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\auth\\RegisterPage.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\pages\\auth\\RegisterPage.tsx",
+              "RelativeToolTip": "src\\pages\\auth\\RegisterPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:54:31.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "api-test.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\api-test.ts",
+              "RelativeDocumentMoniker": "src\\api\\api-test.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\api\\api-test.ts",
+              "RelativeToolTip": "src\\api\\api-test.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T04:37:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "SafeTestConnection.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SafeTestConnection.tsx",
+              "RelativeDocumentMoniker": "src\\components\\SafeTestConnection.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SafeTestConnection.tsx",
+              "RelativeToolTip": "src\\components\\SafeTestConnection.tsx",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwCgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T06:05:47.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "SimpleApiTest.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SimpleApiTest.tsx",
+              "RelativeDocumentMoniker": "src\\components\\SimpleApiTest.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\SimpleApiTest.tsx",
+              "RelativeToolTip": "src\\components\\SimpleApiTest.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T11:07:32.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "TestRegistration.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestRegistration.tsx",
+              "RelativeDocumentMoniker": "src\\components\\TestRegistration.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestRegistration.tsx",
+              "RelativeToolTip": "src\\components\\TestRegistration.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T05:49:24.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "TestConnection.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestConnection.tsx",
+              "RelativeDocumentMoniker": "src\\components\\TestConnection.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\TestConnection.tsx",
+              "RelativeToolTip": "src\\components\\TestConnection.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T04:39:37.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "api-test.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\api-test.ts",
+              "RelativeDocumentMoniker": "src\\utils\\api-test.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\api-test.ts",
+              "RelativeToolTip": "src\\utils\\api-test.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T04:46:04.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-03T03:27:34.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "formatters.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\formatters.ts",
+              "RelativeDocumentMoniker": "src\\utils\\formatters.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\formatters.ts",
+              "RelativeToolTip": "src\\utils\\formatters.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:44:54.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "useOrders.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useOrders.ts",
+              "RelativeDocumentMoniker": "src\\hooks\\useOrders.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\hooks\\useOrders.ts",
+              "RelativeToolTip": "src\\hooks\\useOrders.ts",
+              "ViewState": "AgIAAC0AAAAAAAAAAADwv0kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T03:26:30.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Button.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Button.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ui\\Button.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Button.tsx",
+              "RelativeToolTip": "src\\components\\ui\\Button.tsx",
+              "ViewState": "AgIAACYAAAAAAAAAAAA9wD0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:05:46.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "utils.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\lib\\utils.ts",
+              "RelativeDocumentMoniker": "src\\lib\\utils.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\lib\\utils.ts",
+              "RelativeToolTip": "src\\lib\\utils.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:58:56.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "user.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\user.ts",
+              "RelativeDocumentMoniker": "src\\types\\user.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\types\\user.ts",
+              "RelativeToolTip": "src\\types\\user.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-03T02:41:09.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-02T11:30:44.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "cn.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\cn.ts",
+              "RelativeDocumentMoniker": "src\\utils\\cn.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\utils\\cn.ts",
+              "RelativeToolTip": "src\\utils\\cn.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:06:15.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "EmptyCart.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\EmptyCart.tsx",
+              "RelativeDocumentMoniker": "src\\components\\cart\\EmptyCart.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\EmptyCart.tsx",
+              "RelativeToolTip": "src\\components\\cart\\EmptyCart.tsx",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:59:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "CartButton.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartButton.tsx",
+              "RelativeDocumentMoniker": "src\\components\\cart\\CartButton.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartButton.tsx",
+              "RelativeToolTip": "src\\components\\cart\\CartButton.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:40:31.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "CartItem.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartItem.tsx",
+              "RelativeDocumentMoniker": "src\\components\\cart\\CartItem.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\cart\\CartItem.tsx",
+              "RelativeToolTip": "src\\components\\cart\\CartItem.tsx",
+              "ViewState": "AgIAALQAAAAAAAAAAADwv8kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:41:24.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "mockProducts.ts",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\data\\mockProducts.ts",
+              "RelativeDocumentMoniker": "src\\data\\mockProducts.ts",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\data\\mockProducts.ts",
+              "RelativeToolTip": "src\\data\\mockProducts.ts",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAwwLAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T13:02:13.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "Layout.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Layout.tsx",
+              "RelativeDocumentMoniker": "src\\components\\layout\\Layout.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\layout\\Layout.tsx",
+              "RelativeToolTip": "src\\components\\layout\\Layout.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:11:36.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "Card.tsx",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Card.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ui\\Card.tsx",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\components\\ui\\Card.tsx",
+              "RelativeToolTip": "src\\components\\ui\\Card.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-02T11:48:12.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "globals.css",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\styles\\globals.css",
+              "RelativeDocumentMoniker": "src\\styles\\globals.css",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\styles\\globals.css",
+              "RelativeToolTip": "src\\styles\\globals.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-02T11:05:04.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-02T11:02:41.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tailwind.config.js",
+              "RelativeDocumentMoniker": "tailwind.config.js",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tailwind.config.js",
+              "RelativeToolTip": "tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T11:01:40.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T11:41:13.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "postcss.config.js",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\postcss.config.js",
+              "RelativeDocumentMoniker": "postcss.config.js",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\postcss.config.js",
+              "RelativeToolTip": "postcss.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T11:02:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": ".prettierrc",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.prettierrc",
+              "RelativeDocumentMoniker": ".prettierrc",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.prettierrc",
+              "RelativeToolTip": ".prettierrc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T11:03:24.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF8SURBVDhPjVNLTgJBEG1lwpoFB3GNK9fieA48hD8iwT/ihwgSDAIHgAGXXsEV18CNzL/LquqZdsYM6kteXqcy3fWqpmpNRBgOhyABBEgpAFVKPIMUcYzUyOU\u002BXM/b2qtU3vkSfRjjZTCAMAw1A2LwzdFoBPP5HNqdzuL27n4juibWI\u002BUshBA1DIkhEx9iEorFotgslQqGYbxxAGFEqt1MxmPWJLbLZdZ\u002Bv89q5PMFPiTR6z2zdaxR0fXA0XTBcVywkb4fwHXjRteecIDNQ7UmExVYAdPcxYaqclN46na5WenMKjtlVnTYwcXlVYaDqImW9beD5N/TeGy32QHXm6hZ03ZgiSQHp2fnWQ4oBmJqWSqwAqZpZjt4aLXAD4J0VqyZsmoubfB8H2r1eoaD6NXZ9HcHO\u002BSA3f4AjifXl8rItOETM8ckB9WTWpYD9RdeZ1PWVWAHWXPQaDb59f/w8LiqHeh1pvGkCaP6qB8yXusoxmuNZ7XmII4O9vGuEF86osuDYRkpYQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-12-02T11:34:12.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "tsconfig.node.json",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.node.json",
+              "RelativeDocumentMoniker": "tsconfig.node.json",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\tsconfig.node.json",
+              "RelativeToolTip": "tsconfig.node.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T11:27:38.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "react.svg",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\assets\\react.svg",
+              "RelativeDocumentMoniker": "src\\assets\\react.svg",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\src\\assets\\react.svg",
+              "RelativeToolTip": "src\\assets\\react.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T11:31:24.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": ".eslintrc.cjs",
+              "DocumentMoniker": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.eslintrc.cjs",
+              "RelativeDocumentMoniker": ".eslintrc.cjs",
+              "ToolTip": "C:\\Users\\Vlad123\\Documents\\harvesthub-frontend\\.eslintrc.cjs",
+              "RelativeToolTip": ".eslintrc.cjs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T11:02:57.52Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 741,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

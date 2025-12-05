@@ -1,0 +1,9 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Простые стили для начала */
+body {
+    margin: 0;
+    padding: 0;
+}
